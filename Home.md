@@ -1,1 +1,1 @@
-Welcome to the MAK wiki!
+Welcome to the MAK AUSSICHT wiki page. Here we are hosting all documentation for this repository, to share long-form content about this project, such as how to use it, how we designed it, and its core principles.
