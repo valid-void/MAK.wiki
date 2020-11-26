@@ -49,3 +49,4 @@ Add Content <br> `$ hugo new <path/to/dir/my-first-post.md>`
 
 ## Links for more information
 [Creating a Hugo theme from scratch](https://retrolog.io/blog/creating-a-hugo-theme-from-scratch/)
+[Basic Markdown Syntax](https://www.markdownguide.org/basic-syntax/)
