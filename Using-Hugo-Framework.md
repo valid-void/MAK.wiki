@@ -40,12 +40,12 @@
 4. Check by starting server <br> `$ hugo server`
 
 ## Basic Shell Commands
-To create new text file <br> '$ touch <path/to/dir/myfile.txt>'
+To create new text file <br> `$ touch <path/to/dir/myfile.txt>`
 
-To edit text file <br> '$ echo 'insert text' >> filename.file
+To edit text file <br> '$ echo `insert text' >> filename.file`
 
 ## Basic Hugo Commands
-Add Content <br> '$ hugo new <path/to/dir/my-first-post.md>'
+Add Content <br> `$ hugo new <path/to/dir/my-first-post.md>`
 
 ## Links for more information
 [Creating a Hugo theme from scratch](https://retrolog.io/blog/creating-a-hugo-theme-from-scratch/)
