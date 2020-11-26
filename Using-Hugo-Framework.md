@@ -3,6 +3,7 @@
 1. Create a new site <br> `$ hugo new site <name>`
 2. Add a theme <br> `$ cd name`
 
+##Standard Gugo directory template
 ```
 .
 ├── archetypes
