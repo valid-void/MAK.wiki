@@ -3,11 +3,12 @@
 1. Create a new site <br> `$ hugo new site <name>`
 2. Add a theme <br> `$ cd name`
 
-'.
-├── archetypes
-│   └── default.md
-├── config.toml
-├── content
+    .
+    ├── archetypes
+    │   └── default.md
+    ├── config.toml
+    ├── content
+
 ├── data
 ├── layouts
 ├── resources
@@ -34,5 +35,5 @@
         ├── static
         │   ├── css
         │   └── js
-        └── theme.toml'
+        └── theme.toml
 
