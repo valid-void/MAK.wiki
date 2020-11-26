@@ -42,7 +42,7 @@
 ## Basic Shell Commands
 To create new text file <br> `$ touch <path/to/dir/myfile.txt>`
 
-To edit text file <br> '$ echo `insert text' >> filename.file`
+To edit text file <br> `$ echo 'insert text' >> filename.file`
 
 ## Basic Hugo Commands
 Add Content <br> `$ hugo new <path/to/dir/my-first-post.md>`
