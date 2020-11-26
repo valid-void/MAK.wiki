@@ -48,6 +48,6 @@ To edit text file <br> `$ echo 'insert text' >> filename.file`
 Add Content <br> `$ hugo new <path/to/dir/my-first-post.md>`
 
 ## Links for more information
-[Link 01 to creating a Hugo Theme from scratch](https://retrolog.io/blog/creating-a-hugo-theme-from-scratch/) <br>
-[Link 02 to creating a Hugo Theme from scratch](https://www.pakstech.com/blog/create-hugo-theme/) <br>
+[Creating a Hugo Theme from scratch](https://retrolog.io/blog/creating-a-hugo-theme-from-scratch/) <br>
+[Creating a Hugo Theme (alternative Link)](https://www.pakstech.com/blog/create-hugo-theme/) <br>
 [Link to Basic Markdown Syntax](https://www.markdownguide.org/basic-syntax/)
