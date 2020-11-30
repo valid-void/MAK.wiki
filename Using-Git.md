@@ -28,6 +28,8 @@
 
 <p> Modify the most recent commit in the same branch: <br> <code> $ git commit --amend </code> </p>
 
+<p> Show commit log (one line): <br> <code> $ git log --oneline </code> </p>
+
 <br>
 
 ![Git Essential Workflow Diagram](https://it.mathworks.com/help/matlab/matlab_prog/srcctrl_git_diagram.png)
