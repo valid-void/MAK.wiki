@@ -38,7 +38,7 @@
 <p> Pull latest from remote repository <br> <code> $ git pull </code> </p>
 
 <p> Clone repository into a new directory <br> <code> $ git clone </code> </p>
-# 
+
 
 ### Other Useful Git Commands
 
