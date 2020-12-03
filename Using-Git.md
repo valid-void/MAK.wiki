@@ -20,15 +20,16 @@
 
 ### Branching
 
-<p> Create a new branch <br> <code> $ git branch <NEW BRANCH NAME>
+<p> Create a new branch <br> <code> $ git branch <NEW BRANCH NAME> </code> </p>
 
-<p> Create a new branch **and** checkout <br> <code> $ git checkout -b <NEW BRANCH NAME>
+<p> Create a new branch **and** checkout <br> <code> $ git checkout -b <NEW BRANCH NAME> </code> </p>
 
 <p> Switch branches <br> <code> $ git checkout <BRANCH NAME, CODE or HEAD> </code> </p>
 
 <p> Merging specified Branch into Master Branch <br> <code> $ git checkout <BRANCH NAME> ; git merge master </code> </p>
 
 <p> Move work from Branch directly to Master Branch <br> <code> $ git checkout <BRANCH NAME> ; git rebase master </code> </p>
+
 
 ### Working with Remote Repository
 
@@ -37,6 +38,7 @@
 <p> Pull latest from remote repository <br> <code> $ git pull </code> </p>
 
 <p> Clone repository into a new directory <br> <code> $ git clone </code> </p>
+# 
 
 ### Other Useful Git Commands
 
