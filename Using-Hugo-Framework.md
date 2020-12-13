@@ -51,3 +51,4 @@ Add Content <br> `$ hugo new <path/to/dir/my-first-post.md>`
 [Creating a Hugo Theme from scratch](https://retrolog.io/blog/creating-a-hugo-theme-from-scratch/) <br>
 [Creating a Hugo Theme (alternative Link)](https://www.pakstech.com/blog/create-hugo-theme/) <br>
 [Link to Basic Markdown Syntax](https://www.markdownguide.org/basic-syntax/)
+[Detailed Description of Hugo Content Organisation](https://gohugo.io/content-management/organization/)
