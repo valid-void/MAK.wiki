@@ -42,6 +42,8 @@
 
 ### Other Useful Git Commands
 
+<p> Activate Git Activity Monitor: <br> <code> $ gitk --all & </code> </p>
+
 <p> Show commit log (one line): <br> <code> $ git log --oneline </code> </p>
 
 <p> Git show pack size: <br> <code> $ git count-objects -Hv </code> </p>
