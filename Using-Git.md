@@ -46,6 +46,8 @@
 
 ### Other Useful Git Commands
 
+<p> See changes not staged for commit <br> <code> $ git diff <FILENAME> </code> </p>
+
 <p> Activate Git Activity Monitor: <br> <code> $ gitk --all & </code> </p>
 
 <p> Show commit log (one line): <br> <code> $ git log --oneline </code> </p>
@@ -57,6 +59,7 @@
 <p> Git check ignored files: <br> <code> $ git status --ignored </code> </p>
 
 <p> Modify the most recent commit in the same branch: <br> <code> $ git commit --amend </code> </p>
+
 
 ---------------
 
