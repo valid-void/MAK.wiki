@@ -8,6 +8,7 @@
 
 <p> Check status of working tree <br> <code> $ git status </code> </p>
 
+---------------
 
 ### Committing
 
@@ -17,6 +18,7 @@
 
 <p> Commit specific file in a directory <br> <code> $ git commit -m "Type Comment Here" path/to/my/file.ext </code> </p>
 
+---------------
 
 ### Branching
 
@@ -30,6 +32,7 @@
 
 <p> Move work from Branch directly to Master Branch <br> <code> $ git checkout <BRANCH NAME> ; git rebase master </code> </p>
 
+---------------
 
 ### Working with Remote Repository
 
@@ -39,6 +42,7 @@
 
 <p> Clone repository into a new directory <br> <code> $ git clone </code> </p>
 
+---------------
 
 ### Other Useful Git Commands
 
@@ -54,6 +58,7 @@
 
 <p> Modify the most recent commit in the same branch: <br> <code> $ git commit --amend </code> </p>
 
+---------------
 
 <br>
 
