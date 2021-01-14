@@ -22,15 +22,15 @@
 
 ### Branching
 
-<p> Create a new branch <br> <code> $ git branch <NEW BRANCH NAME> </code> </p>
+<p> Create a new branch <br> <code> $ git branch NEW-BRANCH-NAME </code> </p>
 
 <p> Create a new branch **and** checkout <br> <code> $ git checkout -b <NEW BRANCH NAME> </code> </p>
 
-<p> Switch branches <br> <code> $ git checkout <BRANCH NAME, CODE or HEAD> </code> </p>
+<p> Switch branches <br> <code> $ git checkout BRANCH NAME-or-CODE-or-HEAD </code> </p>
 
-<p> Merging specified Branch into Master Branch <br> <code> $ git checkout <BRANCH NAME> ; git merge master </code> </p>
+<p> Merging specified Branch into Master Branch <br> <code> $ git checkout BRANCH NAME ; git merge master </code> </p>
 
-<p> Move work from Branch directly to Master Branch <br> <code> $ git checkout <BRANCH NAME> ; git rebase master </code> </p>
+<p> Move work from Branch directly to Master Branch <br> <code> $ git checkout BRANCH NAME ; git rebase master </code> </p>
 
 ---------------
 
@@ -46,7 +46,7 @@
 
 ### Other Useful Git Commands
 
-<p> See changes not staged for commit <br> <code> $ git diff <FILENAME> </code> </p>
+<p> See changes not staged for commit <br> <code> $ git diff FILENAME </code> </p>
 
 <p> Activate Git Activity Monitor: <br> <code> $ gitk --all & </code> </p>
 
